@@ -113,6 +113,12 @@ pip install pillow
 python3 icon.py
 ```
 
+## Проверено на
+
+Импорт тестировался на `.srt`, сделанных в [Vibe](https://github.com/thewh1teagle/vibe): его
+многострочные реплики, миллисекундные тайминги и иногда пересекающиеся реплики импортируются без
+проблем.
+
 ## Ограничения
 
 - Только macOS — поиск шрифтов идёт по `/System/Library/Fonts`, `/Library/Fonts` и `~/Library/Fonts`.
