@@ -1,10 +1,12 @@
 # srt2editroom
 
-**Import SRT subtitles into an Editroom timeline as styled, ready-to-edit titles.**
+**Import SRT subtitles into an [Editroom](https://github.com/robbietilton/Editroom) timeline as styled, ready-to-edit titles.**
 
 ![srt2editroom window](assets/screenshot.png)
 
 A tiny macOS app built with [Wails](https://wails.io) (Go backend, vanilla HTML/CSS/JS frontend).
+It is a companion tool for [Editroom](https://github.com/robbietilton/Editroom), the free and
+open-source video editor for Mac.
 Drop an `.srt` file, pick a font, size and colour, hit **Start** — and every cue lands on a new
 video track in the Editroom project you have open, already styled with outline and shadow.
 
@@ -25,7 +27,7 @@ video track in the Editroom project you have open, already styled with outline a
 | | |
 |---|---|
 | OS | macOS 10.13 or newer |
-| Editroom | installed at `/Applications/Editroom.app` (or point `EDITROOM_MCP` at the binary) |
+| Editroom | [installed](https://github.com/robbietilton/Editroom/releases) at `/Applications/Editroom.app` (or point `EDITROOM_MCP` at the binary) |
 | Build tools | Go 1.25+ and the Wails v2 CLI — only if you build from source |
 
 ## Install
