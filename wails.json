@@ -1,0 +1,9 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "SRT2Editroom",
+  "outputfilename": "SRT2Editroom",
+  "author": {
+    "name": "",
+    "email": ""
+  }
+}

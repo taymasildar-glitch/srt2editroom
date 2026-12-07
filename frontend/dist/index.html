@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>SRT → Editroom</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span id="dot" class="dot"></span>
+    <div>
+      <div id="conn">Подключаюсь к Editroom…</div>
+      <div id="proj" class="sub">—</div>
+    </div>
+  </header>
+
+  <main>
+    <div id="drop" class="drop" title="Нажмите, чтобы выбрать файл">
+      <div class="big">Перетащите .srt сюда</div>
+      <div id="file" class="sub">или нажмите, чтобы выбрать файл</div>
+    </div>
+
+    <div class="row">
+      <label>Шрифт
+        <div class="combo">
+          <input id="font" spellcheck="false" autocomplete="off" placeholder="Начните вводить название…">
+          <div id="fontlist" class="list" hidden></div>
+        </div>
+      </label>
+      <label class="narrow">Размер
+        <input id="size" type="number" min="12" max="600" step="1" value="72">
+      </label>
+    </div>
+
+    <div class="row">
+      <label class="narrow">Цвет
+        <input id="color" type="color" value="#FFD400">
+      </label>
+      <button id="start" disabled>Старт</button>
+    </div>
+
+    <pre id="log"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

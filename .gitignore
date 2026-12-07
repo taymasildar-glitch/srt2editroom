@@ -1,0 +1,17 @@
+build/bin
+node_modules
+
+# Compiled binary from `go build`
+/srt2editroom
+
+# macOS
+.DS_Store
+
+# Build output
+*.app
+*.dmg
+*.zip
+
+# Editors
+.idea/
+.vscode/
