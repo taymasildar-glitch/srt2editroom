@@ -1,6 +1,6 @@
 # srt2editroom
 
-**Import SRT subtitles into an [Editroom](https://editroom.app) timeline as styled, ready-to-edit titles.**
+**Import SRT subtitles into an Editroom timeline as styled, ready-to-edit titles.**
 
 ![srt2editroom window](assets/screenshot.png)
 
