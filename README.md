@@ -1,5 +1,7 @@
 # srt2editroom
 
+**English** · [Русский](README.ru.md)
+
 **Import SRT subtitles into an [Editroom](https://github.com/robbietilton/Editroom) timeline as styled, ready-to-edit titles.**
 
 ![srt2editroom window](assets/screenshot.png)
